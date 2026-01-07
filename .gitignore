@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Datos procesados (no subir, son generados)
+data/processed/*.csv
+
+# Dataset raw se incluye en el repo por ser pequeño (300 filas)
+# Si quieres excluirlo, descomenta la siguiente línea:
+# data/raw/*.csv
+
+# Modelos entrenados (son archivos binarios pesados)
+models/*.pkl
+
+# Resultados (pueden regenerarse)
+results/*.png
+results/*.csv
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.bak
+~*
